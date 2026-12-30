@@ -1,0 +1,4 @@
+interface:
+  display_name: "海报设计研究库"
+  short_description: "逐幅研究个人海报收藏，保留图像证据、设计迁移条件与长期权重记录"
+  default_prompt: "使用 $poster-design-skill，进入 LEARN，检查历史索引并独立分析本次新提供的海报。"

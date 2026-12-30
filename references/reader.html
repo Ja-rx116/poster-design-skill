@@ -1,0 +1,58 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>海报研究室 · 样本册 __V__</title>
+<style>
+:root{--ink:#20221f;--line:#d9d9d5;--muted:#636661;--bg:#f8f8f6;--blue:#2647c8;--mono:"Cascadia Mono",Consolas,monospace}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.65 "Microsoft YaHei UI","PingFang SC",sans-serif}button,input,select{color:inherit;font:inherit;background:none;border:0}button,select{cursor:pointer}button:hover,a:hover{color:var(--blue)}a{color:var(--blue);text-underline-offset:4px}header,#tools,footer,.row,.tabs,.actions{display:flex;align-items:center;gap:14px}header{height:78px;padding:0 2.4vw;border-bottom:1px solid var(--line);gap:18px}.symbol{width:30px;height:37px;display:flex;gap:3px;transform:skewY(-13deg)}.symbol i{flex:1;background:var(--ink)}.symbol i:nth-child(2){background:var(--blue);transform:translateY(6px)}h1{font-size:22px;letter-spacing:.065em;line-height:1.2;margin:0}small,.mono,.eyebrow{font:12px/1.5 var(--mono);letter-spacing:.045em}.eyebrow{color:var(--blue);font-weight:bold}.stats{color:var(--muted);margin-left:auto}.stats b{color:var(--ink);font:600 15px var(--mono)}.tabs{gap:0;border:1px solid var(--line);padding:3px;background:white;border-radius:6px}.tabs button{padding:5px 14px;border-radius:4px;font-size:13px}button.active{background:var(--ink);color:white}
+#tools{padding:12px 2.4vw;min-height:63px;border-bottom:1px solid var(--line);flex-wrap:wrap}#query{flex:1;max-width:410px;min-width:180px;background:#fff;padding:7px 12px;border:1px solid var(--line);border-radius:5px;font-size:13px}select{max-width:170px;font-size:13px}#total{font:13px var(--mono);color:var(--muted)}.actions{margin-left:auto;gap:8px}.actions button{border:1px solid #ccc;padding:3px 13px;border-radius:4px;background:white}button:disabled{opacity:.35;cursor:default}#read{display:grid;grid-template-columns:clamp(210px,19vw,320px) minmax(280px,1fr) clamp(365px,33vw,680px);height:calc(100dvh - 143px);min-height:470px}#list,article,#wall{overflow:auto;scrollbar-width:thin}#list{border-right:1px solid var(--line);background:#fff}
+.entry{display:grid;grid-template-columns:50px 1fr;width:100%;text-align:left;align-items:center;gap:13px;padding:12px 13px;border-bottom:1px solid #ebece8;border-left:4px solid transparent;font-size:13px;line-height:1.5}.entry:hover{background:#f5f5f3}.entry.on{border-left-color:var(--blue);color:var(--blue);background:#edf0fc}.entry img{width:50px;height:63px;object-fit:contain;background:#efefed}.entry small{display:block;color:#666;margin-bottom:3px}.short{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+figure{margin:0;display:flex;flex-direction:column;gap:14px;padding:18px 2vw;background:#eaeae7;min-width:0;min-height:0}.row{justify-content:space-between;gap:6px}.badge{font:12px var(--mono);color:#4b5149}.stage{display:flex;flex:1;align-items:center;justify-content:center;min-height:0;width:100%;padding:0;cursor:zoom-in}.stage img{width:100%;height:100%;object-fit:contain;filter:drop-shadow(0px 3px 6px #0001)}figcaption{font-size:12px;color:#585b57}article{padding:24px clamp(20px,2.2vw,42px) 55px;background:white;border-left:1px solid var(--line)}h2{font-size:clamp(23px,2vw,34px);line-height:1.4;letter-spacing:-.025em;margin:8px 0 12px;overflow-wrap:anywhere}.sub{color:var(--muted);font-size:12px}.kicker{display:flex;justify-content:space-between;align-items:center;font:600 13px var(--mono);color:var(--blue)}h3{font-size:16px;line-height:1.45;margin:19px 0 9px;padding-top:15px;border-top:1px solid var(--line)}h3 span{color:#575e53;font:11px var(--mono);margin-right:9px}p{margin:0 0 9px;line-height:1.85}.lead{font-size:16px;font-weight:600;line-height:1.7;margin:18px 0;color:#243b90}.colorbar{display:flex;border:1px solid #e6e6e4;height:24px;margin:12px 0 8px}.palette{display:flex;gap:4px 12px;flex-wrap:wrap;font:11px/1.6 var(--mono);color:var(--muted)}.palette i{display:inline-block;width:10px;height:10px;border:1px solid #0002;margin-right:4px}.weak{color:#696c67;font-size:13px}#wall{display:grid;grid-template-columns:repeat(auto-fill,minmax(192px,1fr));gap:24px;padding:22px 2.4vw 65px}.tile{padding:0;text-align:left;overflow:hidden;align-self:start}.tile img{display:block;background:#ebebe8;width:100%;height:255px;object-fit:contain;padding:12px;margin-bottom:9px}.tile:hover img{background:#dde2f5}.tile small{color:var(--blue)}.tile div{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}dialog{border:0;padding:18px;max-width:min(93vw,1000px);max-height:94vh;background:white}dialog::backdrop{background:#111c}dialog img{display:block;max-width:88vw;max-height:80vh;margin:auto}dialog form{text-align:right}#empty{padding:40px} [hidden]{display:none!important}
+@media(max-width:1040px){#read{grid-template-columns:minmax(265px,1fr) minmax(340px,43vw)}#list{display:none}.stats{display:none}.tabs{margin-left:auto}}
+@media(max-width:740px){header{height:66px;padding:0 15px;gap:10px}h1{font-size:17px}.eyebrow{font-size:10px}.symbol{width:19px;height:27px}#tools{gap:8px;padding:10px 14px}#query{min-width:100%;max-width:none}select{max-width:130px}.actions button{padding:2px 9px}#read{height:auto;display:block}figure{height:65svh;padding:15px}article{padding:22px 20px 40px}#wall{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding:12px}.tile img{height:200px}.tabs button{padding:5px 9px}}
+</style>
+<header><div class="symbol"><i></i><i></i><i></i></div><div><h1>海报研究室</h1><div class="eyebrow">POSTER STUDIES　/　__B__</div></div><div class="stats"><b>__N__</b> 幅作品　<b>__S__</b> 份图源　<b>__U__</b> 份计权　 ·　 __MODE__　__V__</div><div class="tabs"><button id="one" class="active">逐幅</button><button id="all">总览</button></div></header>
+<section id="tools"><input id="query" type="search" placeholder="搜索编号、文件名、展名或手法，例如「负形」" aria-label="搜索样本"><select id="filter" aria-label="筛选"><option value="any">全部作品</option><option value="split">合图拆分 · __M__</option><option value="part">局部可见 · __P__</option><option value="half">权重例外 · __X__</option><option value="wide">横向画幅</option></select><span id="total" aria-live="polite"></span><div class="actions"><button id="prev" aria-label="上一幅">←</button><button id="next" aria-label="下一幅">→</button></div></section>
+<main id="read"><nav id="list"></nav><figure><div class="row"><span id="source" class="badge"></span><a id="full" target="_blank" rel="noopener">查看原图 ↗</a></div><button class="stage" id="zoom" aria-label="放大预览"><img id="hero" alt=""></button><figcaption class="row"><span id="region"></span><span id="px" class="mono"></span></figcaption></figure><article id="sheet"></article></main>
+<main hidden id="wall"></main><div hidden id="empty">没有匹配的样本。可清空搜索或切换范围。</div>
+<dialog id="lens"><form method="dialog"><button>关闭 ×</button></form><img id="big" alt=""></dialog>
+<script id="records" type="application/json">__PAYLOAD__</script>
+<script>
+const $=id=>document.getElementById(id), data=JSON.parse($('records').textContent), all=data.map(x=>x.id), rec=Object.fromEntries(data.map(o=>[o.id,o])), img=x=>'data:image/jpeg;base64,'+x.thumb;
+const idx=data.map(({thumb,...rest})=>JSON.stringify(Object.values(rest)).toLowerCase());
+const safe=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+let found=all, current=rec[location.hash.slice(1)]?location.hash.slice(1):all[0],grid=false;
+function drawList(){
+ $('wall').hidden=!grid||!found.length;$('read').hidden=grid||!found.length;$('empty').hidden=!!found.length;
+ $('all').classList.toggle('active',grid);$('one').classList.toggle('active',!grid);
+ const target=grid?$('wall'):$('list');$(grid?'list':'wall').replaceChildren();target.replaceChildren();
+ for(let key of found){let x=rec[key],b=document.createElement('button'),pic=document.createElement('img');b.className=grid?'tile':'entry';b.id='id'+key;pic.loading='lazy';pic.src=img(x);pic.alt='';b.append(pic);let d=document.createElement('div');d.innerHTML='<small>'+key+(x.exception?'　× '+safe(x.base_units):'')+'</small><span class="short">'+safe(x.label)+'</span>';b.append(d);b.onclick=()=>{current=key;if(grid){grid=false;drawList();window.scrollTo(0,0)}show()};target.append(b)}
+ show()
+}
+function show(){
+ const pos=found.indexOf(current),x=rec[current];
+ $('total').textContent=grid?found.length+' / '+data.length:Math.max(0,pos+1)+' / '+found.length;
+ $('prev').disabled=grid||pos<=0;$('next').disabled=grid||pos>=found.length-1;
+ if(grid||!x||pos<0)return;
+ document.querySelector('.on')?.classList.remove('on');let e=$('id'+current);e.classList.add('on');
+ if(innerWidth>1040&&(e.offsetTop<$('list').offsetTop+$('list').scrollTop||e.offsetTop+e.offsetHeight>$('list').offsetTop+$('list').scrollTop+$('list').clientHeight))e.scrollIntoView({block:'nearest'});
+ try{history.replaceState(null,'','#'+x.id)}catch{};$('source').textContent=x.source_id+'   /   '+x.filename;
+ $('hero').src=img(x);$('hero').alt=x.label;$('region').textContent=x.region;$('px').textContent=x.geometry.visible_box_px.join(' × ')+' px';
+ $('full').href=x.link;
+ const c=x.color, pal=c.palette,part=(n,name,s)=>'<h3><span>'+n+'</span>'+name+'</h3><p>'+safe(s)+'</p>';
+ $('sheet').innerHTML='<div class="kicker"><span>'+x.id+'　/　'+safe(x.source_kind)+'</span><span>权重 '+safe(x.weight)+'</span></div><h2>'+safe(x.label)+'</h2><div class="sub">'+(x.visibility==='partial'?'局部可见　·　':'')+'观察可信度 '+safe(x.confidence.visible)+'　·　推断可信度 '+safe(x.confidence.inference)+'</div>'+
+ (x.exception?'<p class="lead">'+safe(x.exception)+'</p>':'')+
+ part('01','图像观察',x.imagery)+'<p class="weak">推测用途　'+safe(x.inferences.context)+'</p>'+
+ part('02','构图与读序',x.composition)+part('03','文字层级',x.typography)+part('04','色彩关系',c.assessment)+
+ '<div class="colorbar">'+pal.map(z=>'<i style="background:'+z.rgb+';flex:'+z.pct+'"></i>').join('')+'</div><div class="palette">'+pal.map(z=>'<span><i style="background:'+z.rgb+'"></i>'+z.rgb+'　'+z.pct+'%</span>').join('')+'</div><p class="weak">可见区域估算　·　平均明度 '+safe(c.mean_value_pct)+'%　饱和度 '+safe(c.mean_saturation_pct)+'%</p>'+
+ part('05','概念推断',x.concept)+part('06','可迁移的方法',x.transferable_methods[0])+'<p class="weak">适用限制　'+safe(x.limitations[0])+'</p>'+
+ part('07','待核信息',x.unknowns.join('。'))+'<p class="weak">检索名用于识别作品。概念和迁移建议未经设计测试。图像尺寸为可见区域外接框。色值来自屏幕图像估算。</p>';
+ $('sheet').scrollTop=0;
+}
+function filter(){let q=$('query').value.toLowerCase().trim(),f=$('filter').value;found=all.filter((k,i)=>{let x=data[i];return idx[i].includes(q)&&(f==='any'||(f==='split'&&x.multi)||(f==='part'&&x.visibility==='partial')||(f==='half'&&!!x.exception)||(f==='wide'&&x.geometry.width_over_height>1))});if(!found.includes(current))current=found[0];drawList()}
+$('query').oninput=filter;$('filter').onchange=filter;
+$('all').onclick=()=>{grid=true;drawList()};$('one').onclick=()=>{grid=false;drawList()};
+function step(n){const k=found[found.indexOf(current)+n];if(k){current=k;show()}}
+$('prev').onclick=()=>step(-1);$('next').onclick=()=>step(1);
+$('zoom').onclick=()=>{$('big').src=$('hero').src;$('lens').showModal()};$('lens').onclick=()=>$('lens').close();
+document.addEventListener('keydown',e=>{if(grid||$('lens').open||/INPUT|SELECT/.test(e.target.tagName))return;if(e.key==='ArrowLeft')step(-1);if(e.key==='ArrowRight')step(1)});
+if(!data.length)$('empty').textContent='样本库为空。请用 LEARN 分析第一幅有权使用的海报，再重新生成样本册。';
+drawList();
+</script></html>
